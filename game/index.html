@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Cup Soccer — Ember Foxes vs Azure Herons</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="scoreboard">
+    <div class="team home"><span class="badge fox"></span><span class="name">EMBER FOXES</span><span class="score" id="score-home">0</span></div>
+    <div class="clockbox"><span id="clock">02:00</span><span id="phase">KICK-OFF</span></div>
+    <div class="team away"><span class="score" id="score-away">0</span><span class="name">AZURE HERONS</span><span class="badge heron"></span></div>
+  </header>
+  <div id="stamina-row"><span>SPRINT</span><div id="stamina-track"><div id="stamina-fill"></div></div><span id="hint">WASD / arrows move &middot; SPACE shoot &middot; X pass &middot; SHIFT sprint &middot; TAB or click switch player &middot; R restart</span></div>
+  <div id="pitch-wrap">
+    <canvas id="pitch" width="960" height="600"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="overlay" class="hidden"></div>
+  </div>
+  <footer id="caption">Sunset Cup &mdash; a 2-minute street final under the floodlights. First whistle blows when you move.</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
